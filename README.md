@@ -1,3 +1,21 @@
+## QUDT · Independent study guide
+
+[Open QUDT · Quantities and units in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#qudt-measurement) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/qudt/) · [Publisher resource](https://qudt.org/)
+
+Quantities, units, dimensions and data types. A power reading needs a unit such as the watt to be interpretable.
+
+```mermaid
+flowchart LR
+    A["Power measurement"] -->|"has value"| B["Quantity value"]
+    B -->|"uses unit"| C["Watt"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [qudt/qudt-public-repo](https://github.com/qudt/qudt-public-repo) at [`843d71a798`](https://github.com/qudt/qudt-public-repo/commit/843d71a798ea18b13fbee69ce8d47da8363b6c8c). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 QUDT - ***Q***uantities, ***U***nits, ***D***imensions and Data***T***ypes
 ==========================================================================
 
