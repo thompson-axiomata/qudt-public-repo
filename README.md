@@ -1,6 +1,8 @@
 ## QUDT · Independent study guide
 
-[Open QUDT · Quantities and units in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#qudt-measurement) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/qudt/) · [Publisher resource](https://qudt.org/)
+[Explore QUDT OWL Schema in WebVOWL](https://webvowl.thompsonaxiomata.com/#qudt-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#qudt-measurement) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/qudt/) · [Publisher resource](https://qudt.org/)
+
+v3.5.5 · 2026-12-14 · QUDT.org. Schema with coordinate system and datatype modules. Unit listings, external schemas and the UCUM table are outside this view. [Publisher download](https://qudt.org/3.5.5/schema/qudt.ttl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
 Quantities, units, dimensions and data types. A power reading needs a unit such as the watt to be interpretable.
 
