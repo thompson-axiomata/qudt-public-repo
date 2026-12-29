@@ -1,8 +1,22 @@
-## QUDT · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> QUDT · Independent study guide
 
 [Explore QUDT OWL Schema in WebVOWL](https://webvowl.thompsonaxiomata.com/#qudt-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#qudt-measurement) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/qudt/) · [Publisher resource](https://qudt.org/)
 
 v3.5.5 · 2026-12-14 · QUDT.org. Schema with coordinate system and datatype modules. Unit listings, external schemas and the UCUM table are outside this view. [Publisher download](https://qudt.org/3.5.5/schema/qudt.ttl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="QUDT architecture: schema, core vocabularies, supporting vocabularies"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
+
+<p align="center"><a href="https://thompson-axiomata.github.io/qudt-public-repo/"><img src="https://raw.githubusercontent.com/thompson-axiomata/qudt-public-repo/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of QUDT, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/qudt-public-repo/) · 262 classes, 212 properties |
+| **Persistent IRI** | <http://qudt.org/schema/qudt> (publisher namespace) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/qudt> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/qudt/> |
+| **License** | [CC BY 4.0 with additional UCUM terms](https://qudt.org/3.5.5/schema/qudt.ttl) |
 
 Quantities, units, dimensions and data types. A power reading needs a unit such as the watt to be interpretable.
 
@@ -16,7 +30,7 @@ flowchart LR
 
 **Used in [RootViewer](https://rootviewer.com/)**, a 3D plant growth viewer. RootViewer is a Thompson Axiomata project, owned by Brent Thompson. Its plant profiles use QUDT units for lengths, angles and hours.
 
-This Thompson Axiomata fork follows [qudt/qudt-public-repo](https://github.com/qudt/qudt-public-repo) at [`ee5d4ddb76`](https://github.com/qudt/qudt-public-repo/commit/ee5d4ddb76e650f370073dab397fef4618d94eb9). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [qudt/qudt-public-repo](https://github.com/qudt/qudt-public-repo) at [`ee5d4ddb76`](https://github.com/qudt/qudt-public-repo/commit/ee5d4ddb76e650f370073dab397fef4618d94eb9). The diagram and links are independent additions by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). [Explore the Atlas](https://thompsonaxiomata.com/atlas/).
 
 ---
 
