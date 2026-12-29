@@ -14,6 +14,8 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
+**Used in [RootViewer](https://rootviewer.com/)**, a 3D plant growth viewer by Thompson Axiomata. Its plant profiles use QUDT units for lengths, angles and hours.
+
 This Thompson Axiomata fork follows [qudt/qudt-public-repo](https://github.com/qudt/qudt-public-repo) at [`ee5d4ddb76`](https://github.com/qudt/qudt-public-repo/commit/ee5d4ddb76e650f370073dab397fef4618d94eb9). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
