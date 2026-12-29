@@ -8,6 +8,16 @@ v3.5.5 · 2026-12-14 · QUDT.org. Schema with coordinate system and datatype mod
 
 **[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
+<p align="center"><a href="https://thompson-axiomata.github.io/qudt-public-repo/"><img src="https://raw.githubusercontent.com/thompson-axiomata/qudt-public-repo/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of QUDT, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/qudt-public-repo/) · 262 classes, 212 properties |
+| **Persistent IRI** | <http://qudt.org/schema/qudt> (publisher namespace) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/qudt> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/qudt/> |
+| **License** | [CC BY 4.0 with additional UCUM terms](https://qudt.org/3.5.5/schema/qudt.ttl) |
+
 Quantities, units, dimensions and data types. A power reading needs a unit such as the watt to be interpretable.
 
 ```mermaid
