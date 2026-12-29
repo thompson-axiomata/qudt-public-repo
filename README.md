@@ -1,6 +1,8 @@
 QUDT - ***Q***uantities, ***U***nits, ***D***imensions and Data***T***ypes
 ==========================================================================
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ## Quick-Start Guide
 
 There are three ways to bring the QUDT ontology into your environment.
