@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 883" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
+<title id="t">QUDT architecture</title>
+<desc id="d">Schema: QUDT schema, Data types, Coordinates; Core vocabularies: Quantity kinds, Units, Dimension vectors; Supporting vocabularies: Systems of units, Systems of quantity kinds, Prefixes, Physical constants</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">QUDT</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Quantities, units, dimensions and data types</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">260 classes · 216 properties</text>
+<g transform="translate(1648.0 36)"><path fill="#008881" d="M32 5 2 56.96 32 39.64Z"/><path fill="#0c2946" d="M32 5 62 56.96 32 39.64Z"/><path fill="#23617a" d="M2 56.96 62 56.96 32 39.64Z"/></g>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Schema</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">The classes that</text>
+<text x="46.0" y="251.0" font-size="13" fill="#4c5d69" font-weight="400">vocabularies fill in</text>
+<rect x="24" y="359.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="359.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="393.0" font-size="18" fill="#23617a" font-weight="700">Core vocabularies</text>
+<text x="46.0" y="416.0" font-size="13" fill="#4c5d69" font-weight="400">What is measured and in</text>
+<text x="46.0" y="434.0" font-size="13" fill="#4c5d69" font-weight="400">which unit</text>
+<rect x="24" y="617.0" width="1710.0" height="152.0" rx="16" fill="#e2f3f1"/><rect x="24" y="617.0" width="6" height="152.0" rx="3" fill="#008881"/>
+<text x="46.0" y="651.0" font-size="18" fill="#008881" font-weight="700">Supporting</text>
+<text x="46.0" y="674.0" font-size="18" fill="#008881" font-weight="700">vocabularies</text>
+<text x="46.0" y="697.0" font-size="13" fill="#4c5d69" font-weight="400">Systems, prefixes and</text>
+<text x="46.0" y="715.0" font-size="13" fill="#4c5d69" font-weight="400">constants</text>
+<path d="M1358.0 308.0L1358.0 334.5Q1358.0 343.5 1349.0 343.5L1001.0 343.5Q992.0 343.5 992.0 334.5L992.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M626.0 308.0L626.0 334.5Q626.0 343.5 635.0 343.5L983.0 343.5Q992.0 343.5 992.0 334.5L992.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1010.0 491.0L1010.0 511.2Q1010.0 520.2 1019.0 520.2L1174.0 520.2Q1183.0 520.2 1183.0 529.2L1183.0 637.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1010.0 491.0L1010.0 511.2Q1010.0 520.2 1019.0 520.2L1174.0 520.2Q1183.0 520.2 1183.0 529.2L1183.0 637.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M938.0 491.0L938.0 540.4Q938.0 549.4 929.0 549.4L653.0 549.4Q644.0 549.4 644.0 540.4L644.0 491.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M938.0 491.0L938.0 540.4Q938.0 549.4 929.0 549.4L653.0 549.4Q644.0 549.4 644.0 540.4L644.0 491.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1046.0 491.0L1046.0 540.4Q1046.0 549.4 1055.0 549.4L1367.0 549.4Q1376.0 549.4 1376.0 540.4L1376.0 491.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1046.0 491.0L1046.0 540.4Q1046.0 549.4 1055.0 549.4L1367.0 549.4Q1376.0 549.4 1376.0 540.4L1376.0 491.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M680.0 491.0L680.0 569.6Q680.0 578.6 689.0 578.6L1331.0 578.6Q1340.0 578.6 1340.0 569.6L1340.0 491.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M680.0 491.0L680.0 569.6Q680.0 578.6 689.0 578.6L1331.0 578.6Q1340.0 578.6 1340.0 569.6L1340.0 491.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M433.0 637.0L433.0 529.2Q433.0 520.2 442.0 520.2L563.0 520.2Q572.0 520.2 572.0 511.2L572.0 491.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M433.0 637.0L433.0 529.2Q433.0 520.2 442.0 520.2L563.0 520.2Q572.0 520.2 572.0 511.2L572.0 491.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M835.0 637.0L835.0 529.2Q835.0 520.2 844.0 520.2L965.0 520.2Q974.0 520.2 974.0 511.2L974.0 491.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M835.0 637.0L835.0 529.2Q835.0 520.2 844.0 520.2L965.0 520.2Q974.0 520.2 974.0 511.2L974.0 491.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M799.0 637.0L799.0 529.2Q799.0 520.2 790.0 520.2L617.0 520.2Q608.0 520.2 608.0 511.2L608.0 491.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M799.0 637.0L799.0 529.2Q799.0 520.2 790.0 520.2L617.0 520.2Q608.0 520.2 608.0 511.2L608.0 491.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1219.0 637.0L1219.0 529.2Q1219.0 520.2 1228.0 520.2L1540.0 520.2Q1549.0 520.2 1549.0 529.2L1549.0 637.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1219.0 637.0L1219.0 529.2Q1219.0 520.2 1228.0 520.2L1540.0 520.2Q1549.0 520.2 1549.0 529.2L1549.0 637.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M469.0 637.0L469.0 616.8Q469.0 607.8 478.0 607.8L1138.0 607.8Q1147.0 607.8 1147.0 616.8L1147.0 637.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M469.0 637.0L469.0 616.8Q469.0 607.8 478.0 607.8L1138.0 607.8Q1147.0 607.8 1147.0 616.8L1147.0 637.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="1029.8" y="509.2" width="133.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1096.5" y="524.7" font-size="13" fill="#8a4315" text-anchor="middle">applicable system</text>
+<rect x="707.1" y="538.4" width="167.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="791.0" y="553.9" font-size="13" fill="#8a4315" text-anchor="middle">unit for quantity kind</text>
+<rect x="1134.0" y="538.4" width="154.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1211.0" y="553.9" font-size="13" fill="#8a4315" text-anchor="middle">has dimension vector</text>
+<rect x="933.0" y="567.6" width="154.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1010.0" y="583.1" font-size="13" fill="#8a4315" text-anchor="middle">has dimension vector</text>
+<rect x="435.9" y="509.2" width="133.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="502.5" y="524.7" font-size="13" fill="#8a4315" text-anchor="middle">has quantity kind</text>
+<rect x="868.9" y="509.2" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="904.5" y="524.7" font-size="13" fill="#8a4315" text-anchor="middle">has unit</text>
+<rect x="636.9" y="509.2" width="133.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="703.5" y="524.7" font-size="13" fill="#8a4315" text-anchor="middle">has quantity kind</text>
+<rect x="1355.3" y="509.2" width="57.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1384.0" y="524.7" font-size="13" fill="#8a4315" text-anchor="middle">prefix</text>
+<rect x="748.2" y="596.8" width="119.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="808.0" y="612.3" font-size="13" fill="#8a4315" text-anchor="middle">has unit system</text>
+<rect x="874.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M874.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="886.0" y="219.0" font-size="15" fill="#fff" font-weight="700">QUDT schema</text>
+<text x="1098.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">176</text>
+<text x="886.0" y="250.0" font-size="13.5" fill="#19242d" >QUDT Concept</text>
+<text x="886.0" y="271.0" font-size="13.5" fill="#19242d" >QUDT Aspect</text>
+<text x="886.0" y="292.0" font-size="13.5" fill="#19242d" >Statement</text>
+<rect x="1240.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1240.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1252.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Data types</text>
+<text x="1464.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">258</text>
+<text x="1252.0" y="250.0" font-size="13.5" fill="#19242d" >Datatype</text>
+<text x="1252.0" y="271.0" font-size="13.5" fill="#19242d" >Encoding</text>
+<text x="1252.0" y="292.0" font-size="13.5" fill="#19242d" >Graph Type</text>
+<rect x="508.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M508.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="520.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Coordinates</text>
+<text x="732.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">48</text>
+<text x="520.0" y="250.0" font-size="13.5" fill="#19242d" >Coordinate system</text>
+<text x="520.0" y="271.0" font-size="13.5" fill="#19242d" >Reference Frame</text>
+<text x="520.0" y="292.0" font-size="13.5" fill="#19242d" >Coordinate Center Kind</text>
+<rect x="508.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M508.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="520.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Quantity kinds</text>
+<text x="732.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1,248</text>
+<text x="520.0" y="433.0" font-size="13.5" fill="#19242d" >Length</text>
+<text x="520.0" y="454.0" font-size="13.5" fill="#19242d" >Mass</text>
+<text x="520.0" y="475.0" font-size="13.5" fill="#19242d" >Time</text>
+<rect x="874.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M874.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="886.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Units</text>
+<text x="1098.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2,951</text>
+<text x="886.0" y="433.0" font-size="13.5" fill="#19242d" >Metre</text>
+<text x="886.0" y="454.0" font-size="13.5" fill="#19242d" >Kilogram</text>
+<text x="886.0" y="475.0" font-size="13.5" fill="#19242d" >Second</text>
+<rect x="1240.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1240.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1252.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Dimension vectors</text>
+<text x="1464.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">275</text>
+<text x="1252.0" y="433.0" font-size="13.5" fill="#19242d" >length, mass, time</text>
+<text x="1252.0" y="454.0" font-size="13.5" fill="#19242d" >current, temperature</text>
+<text x="1252.0" y="475.0" font-size="13.5" fill="#19242d" >amount, luminous intensity</text>
+<rect x="1057.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Systems of units</text>
+<text x="1281.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">10</text>
+<text x="1069.0" y="691.0" font-size="13.5" fill="#19242d" >Astronomic System Of Units</text>
+<text x="1069.0" y="712.0" font-size="13.5" fill="#19242d" >CGS System of Units</text>
+<text x="1069.0" y="733.0" font-size="13.5" fill="#19242d" >CGS System of Units - EMU</text>
+<rect x="325.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Systems of quantity kinds</text>
+<text x="549.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">9</text>
+<text x="337.0" y="691.0" font-size="13.5" fill="#19242d" >CGS System of Quantity Kinds</text>
+<text x="337.0" y="712.0" font-size="13.5" fill="#19242d" >CGS-EMU System of Quantity Kinds</text>
+<text x="337.0" y="733.0" font-size="13.5" fill="#19242d" >CGS-ESU System of Quantity Kinds</text>
+<rect x="1423.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Prefixes</text>
+<text x="1647.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">33</text>
+<text x="1435.0" y="691.0" font-size="13.5" fill="#19242d" >Atto</text>
+<text x="1435.0" y="712.0" font-size="13.5" fill="#19242d" >Centi</text>
+<text x="1435.0" y="733.0" font-size="13.5" fill="#19242d" >Deca</text>
+<rect x="691.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Physical constants</text>
+<text x="915.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">662</text>
+<text x="703.0" y="691.0" font-size="13.5" fill="#19242d" >Alpha particle mass</text>
+<text x="703.0" y="712.0" font-size="13.5" fill="#19242d" >Alpha particle mass energy equiv…</text>
+<text x="703.0" y="733.0" font-size="13.5" fill="#19242d" >Alpha particle-electron mass rat…</text>
+<text x="46.0" y="807.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 803.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="807.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 803.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="807.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="588.0" y="807.0" font-size="13" fill="#4c5d69" >Numbers count terms: classes, relations and individuals.</text>
+<path d="M24 827.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="855.0" font-size="13" fill="#4c5d69" >Source: QUDT, repository main branch</text>
+<text x="1712.0" y="855.0" font-size="13" fill="#4c5d69" text-anchor="end">Figure by Brent Alexander Thompson · Thompson Axiomata LLC · thompsonaxiomata.com/atlas</text>
+</svg>
